@@ -109,6 +109,14 @@ export const TOOLS: Tool[] = [
     launcher: "launchers/Build Tilesets.cmd",
   },
   {
+    id: "mapsprites", name: "Fetch Map Sprites", group: "Assets",
+    summary: "Downloads the original FE8 unit map sprites the scenario viewer draws.",
+    when: "Once, on a fresh clone. Without them units show as class tokens.",
+    script: ["tools/assetgen/mapsprites.ts"],
+    prereqs: [{ label: "An internet connection (downloads from the FE-Repo on GitHub)" }],
+    launcher: "launchers/Fetch Map Sprites.cmd",
+  },
+  {
     id: "anims", name: "Cache Animations", group: "Assets",
     summary: "Pre-generates every battle animation GIF so the Animations tab is instant.",
     when: "Optional. Run it once when you have a few minutes; it skips what is cached.",

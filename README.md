@@ -174,11 +174,13 @@ chapter's own map image.
 
 The scenario viewer draws units as the original FE8 map sprites (idle animation, enemies
 in the game's red palette, greyed once they have acted) when they are installed, and
-falls back to class tokens otherwise. The sprites are not committed: save the standing
-sheets listed in `assets/mapsprites/CREDITS.md` from the FEUniverse
-[FE-Repo](https://github.com/Klokinator/FE-Repo) into `assets/mapsprites/` under the
-local names shown there. `data/mapsprites.json` maps each class to its sheet. The
-Sprites dropdown switches between map sprites, portraits and class tokens.
+falls back to class tokens otherwise. The sprites are not committed. One-time setup:
+double-click **Fetch Map Sprites.cmd** (or run
+`node --no-warnings tools/assetgen/mapsprites.ts`). It downloads the 74 standing sheets
+from the community [FE-Repo](https://github.com/Klokinator/FE-Repo), at the commit pinned
+in `data/mapsprites.json`, into `assets/mapsprites/` (gitignored; see
+`assets/mapsprites/CREDITS.md`). It is safe to re-run; add `--force` to download again.
+The Sprites dropdown switches between map sprites, portraits and class tokens.
 
 ## See it in action
 

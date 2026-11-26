@@ -12,7 +12,9 @@ on a `#80a080` background. `data/mapsprites.json` maps each class id to its file
 team palettes in that file (blue player, red enemy) are FE8's own unit map palettes, read
 from the ROM at offset 0x59EE20 (blue) and 0x59EE40 (red).
 
-To restore the sprites, save each source file below as the local name shown.
+To download them, double-click `Fetch Map Sprites.cmd` (or run
+`node --no-warnings tools/assetgen/mapsprites.ts`). It fetches each source file below,
+at the FE-Repo commit pinned in `data/mapsprites.json`, and saves it under the local name.
 
 | Local file | Source path under `Map Sprites/` |
 |---|---|
