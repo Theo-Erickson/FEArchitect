@@ -184,7 +184,7 @@ The Sprites dropdown switches between map sprites, portraits and class tokens.
 
 ## See it in action
 
-Every clip is the real project, recorded with Readmotion. Nothing is mocked up.
+Every clip is the real project. Nothing is mocked up.
 
 <table>
 <tr>
@@ -230,7 +230,6 @@ flowchart LR
     d_src --> d_src_grid["grid/"]
     root --> d_tools["tools/<br/><small>23 files</small>"]
     d_tools --> d_tools_assetgen["assetgen/"]
-    d_tools --> d_tools_readmotion["readmotion/"]
 ```
 
 ```mermaid
@@ -267,16 +266,7 @@ launchers/    double-click launchers for each tool
 maps/         hand-made grid maps
 mcp/          the CLI, MCP server and Ollama bridge
 src/          fight math, grid engine, editor and game pages
-tools/        asset import and Readmotion config
-```
-
-### Recording the README media
-
-The GIFs above are made with Readmotion from `tools/readmotion/readmotion.json`. Open it in the Readmotion app and click **Record all**, then **Create README**, or from a terminal:
-
-```
-readmotion-cli capture tools/readmotion/readmotion.json
-readmotion-cli build tools/readmotion/readmotion.json
+tools/        asset import
 ```
 
 ## Roadmap
