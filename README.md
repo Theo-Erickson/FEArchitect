@@ -167,7 +167,6 @@ flowchart LR
     root --> d_tools["tools/<br/><small>22 files</small>"]
     d_tools --> d_tools_assetgen["assetgen/"]
     d_tools --> d_tools_febuilder_cli["febuilder-cli/"]
-    d_tools --> d_tools_readmotion["readmotion/"]
 ```
 
 ```mermaid
